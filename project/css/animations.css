@@ -1,0 +1,8 @@
+@keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes pulse { 0%, 100% { box-shadow: 0 0 35px rgba(85,166,255,.12); } 50% { box-shadow: 0 0 70px rgba(85,166,255,.28); } }
+@keyframes drift { 0%, 100% { transform: rotate(35deg) translateY(0); } 50% { transform: rotate(35deg) translateY(-8px); } }
+.hero-content { animation: rise .8s ease-out both; }
+.card { animation: rise .65s ease-out both; }
+.card:nth-child(2n) { animation-delay: .08s; }
+.card:nth-child(3n) { animation-delay: .16s; }
+.feature-visual .orb { animation: pulse 4s ease-in-out infinite; }
